@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Livora</string>
+    <string name="notification_channel_streaming">Livora Streaming</string>
+    <string name="notification_streaming_description">Active streaming session</string>
+    <string name="stream_status_connecting">Connecting...</string>
+    <string name="stream_status_live">Live</string>
+    <string name="stream_status_reconnecting">Reconnecting...</string>
+    <string name="stream_status_ended">Stream ended</string>
+    <string name="probe_analyzing">Analyzing your device...</string>
+    <string name="probe_error_title">Device compatibility check failed</string>
+    <string name="action_go_live">Go Live</string>
+    <string name="action_stop">Stop</string>
+</resources>
